@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "timetool"
-version = "1!0.0.1798141995"
+version = "1!0.0.1798142021"
 description = "Common time related functions"
 authors = [
     { name = "Justin Keogh", email = "github.com@v6y.net" },
@@ -16,7 +16,7 @@ dependencies = [
     "click-auto-help @ git+https://github.com/jakeogh/click-auto-help@3bddf633cb62ada70968ac16aea5a6c484e6459b",
     "clicktool @ git+https://github.com/jakeogh/clicktool@654c8b182bb8abe07e62c80531b562d5a742fdaf",
     "eprint @ git+https://github.com/jakeogh/eprint@6ee1deca0c24b684eb5093247d6bd22e11f1b057",
-    "timestamptool @ git+https://github.com/jakeogh/timestamptool@8e38d8c8cff827867887c99a4a247f19cd487569",
+    "timestamptool @ git+https://github.com/jakeogh/timestamptool@a718b9e3d4aeb83afa9821b24f5ceca3fd10b51c",
 ]
 license = "ISC"
 requires-python = ">=3.11"
